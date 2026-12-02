@@ -21,7 +21,7 @@ for chr in {1..22}; do
     echo "plink1.9 \
       --bfile ${GENO_DIR}/sibs.relabeled.chr${chr} \
       --pheno ${PHENO_FILE} \
-      --pheno-name pheno${iter} \
+      --pheno-name pheno_${iter} \
       --qfam mperm=1 --memory 32000 --silent --threads 64 \
       --out ${OUT_DIR}/blockjackknife.se.chr${chr}.iter${iter}" >> "$script_name"
   done
